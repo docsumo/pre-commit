@@ -59,7 +59,7 @@ repos:
         minimum_pre_commit_version: "2.9.2"
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.11.7
+    rev: v0.17.8
     hooks:
       - id: ruff
         args: ["--fix", "--select=I,E,W,F,S,T201", "--ignore=E501"]
